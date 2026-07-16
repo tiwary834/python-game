@@ -1,14 +1,18 @@
-# Rock Paper Scissors
+# Rock Paper Scissors Game
 
-Simple CLI game. Run with:
+A simple Rock Paper Scissors game built using Python.
 
-```
-python index.py
-```
+## Features
+- User vs Computer
+- Random computer choice
+- Win/Lose/Tie detection
+- Play multiple rounds
 
-Tests:
+## Technologies Used
+- Python 3
+- Random Module
 
-```
-pip install -r ../requirements.txt
-pytest
-```
+## How to Run
+
+```bash
+python game.py
